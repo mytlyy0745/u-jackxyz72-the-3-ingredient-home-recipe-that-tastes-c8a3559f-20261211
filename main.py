@@ -10,7 +10,7 @@ tomatoes turned glossy by butter.
 import os
 
 RECIPE = (
-    "Onion, butter, canned tomatoes: halve the onion, simmer 45 minutes, "
+    "One onion, butter, canned tomatoes: halve the onion, simmer low 45 minutes, "
     "throw the onion away \u2014 butter turns tinny tomatoes into a glossy "
     "trattoria sauce."
 )
